@@ -1,0 +1,41 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "pytest": "9.2.0"
+  },
+  "test_file_matches_previous_suite_after_newline_normalization": true,
+  "runs": [
+    {
+      "name": "baseline",
+      "exit_code": 0,
+      "summary": "73 passed in 0.08s",
+      "failed": [],
+      "implementation_sha256": "1ca52c38943780f4f6001cea006918f642a334030c992825bd210a28fc030c1b",
+      "test_sha256": "cf44834fe96c1e725af525fb5eaec3eb61208e1bddc028e6ae06e1dc6bb21b4e"
+    },
+    {
+      "name": "mutated",
+      "exit_code": 1,
+      "summary": "7 failed, 66 passed in 0.15s",
+      "failed": [
+        "test_attendance.py::test_eligibility_fr1_2_fr1_4_fr1_5_fr3[FR1.4-FR3.3-exact-threshold]",
+        "test_attendance.py::test_eligibility_fr1_2_fr1_4_fr1_5_fr3[FR1.4-FR3.3-exact-fraction]",
+        "test_attendance.py::test_eligibility_fr1_2_fr1_4_fr1_5_fr3[FR1.4-FR3.3-scaled-fraction]",
+        "test_attendance.py::test_unrounded_threshold_fr1_3[FR1.3-exact-75-percent]",
+        "test_attendance.py::test_unrounded_threshold_fr1_3[FR1.3-exact-large-ratio]",
+        "test_attendance.py::test_keyword_arguments_fr1_1 - assert False is True",
+        "test_attendance.py::test_independent_calls_fr1_2 - assert False is True"
+      ],
+      "implementation_sha256": "45c0107c3368ef6bb87f80fea9db6b8ebdaa3d81c25cdc0509be41aa87506053",
+      "test_sha256": "cf44834fe96c1e725af525fb5eaec3eb61208e1bddc028e6ae06e1dc6bb21b4e"
+    },
+    {
+      "name": "restored",
+      "exit_code": 0,
+      "summary": "73 passed in 0.18s",
+      "failed": [],
+      "implementation_sha256": "1ca52c38943780f4f6001cea006918f642a334030c992825bd210a28fc030c1b",
+      "test_sha256": "cf44834fe96c1e725af525fb5eaec3eb61208e1bddc028e6ae06e1dc6bb21b4e"
+    }
+  ]
+}

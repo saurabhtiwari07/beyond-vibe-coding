@@ -1,0 +1,40 @@
+# Beyond Vibe Coding — Exercise 2: Test reveal
+
+Use only after you saved your original `attendance.py`.
+
+## Instructions
+
+1. Copy the supplied [test_attendance.py](test_attendance.py) into your first solution folder, beside your existing `attendance.py`.
+2. Open the terminal in that folder. Confirm both exact filenames exist.
+3. Use the Python environment you prepared at the beginning. If pytest is missing, create a local venv, install it with the venv interpreter and `-m pip install pytest==9.2.0`. Activation is optional.
+4. Run:
+
+```sh
+python -m pytest test_attendance.py -q --tb=no
+```
+
+If using a local venv without activation on Windows:
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest test_attendance.py -q --tb=no
+```
+
+On macOS/Linux:
+
+```bash
+./.venv/bin/python -m pytest test_attendance.py -q --tb=no
+```
+
+These paths assume the venv is in your first solution folder. If you created it in the starter directory, use the corresponding absolute interpreter path or activate that environment before changing folders.
+
+Expected: pytest collects **73 cases**. Your pass/fail counts depend on your AI-generated solution. If pytest cannot collect the tests, check the filenames, working folder and Python/pytest environment; this is a setup issue, not a behavior failure.
+
+## Record
+
+- Assistant/model:
+- Passed:
+- Failed:
+- Errors/skipped:
+- One unexpected failure:
+
+Do not fix the implementation or change the approved tests yet. Share your result and discuss what the original prompt left unspecified. The facilitator will provide the next exercise.

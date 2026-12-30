@@ -1,0 +1,4 @@
+# Keep exact bytes of approved original artifacts (including line endings).
+/02-independent-testing/test_attendance.py -text
+/reference-solutions/**/attendance.py -text
+/presentations/*.pdf binary

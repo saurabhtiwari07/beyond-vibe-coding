@@ -1,0 +1,47 @@
+......FFF.......F..F.F.................................................F [ 98%]
+.                                                                        [100%]
+=================================== FAILURES ===================================
+_____ test_eligibility_fr1_2_fr1_4_fr1_5_fr3[FR1.4-FR3.3-exact-threshold] ______
+test_attendance.py:126: in test_eligibility_fr1_2_fr1_4_fr1_5_fr3
+    assert eligible(attended, total) is expected
+E   assert False is True
+E    +  where False = eligible(75, 100)
+______ test_eligibility_fr1_2_fr1_4_fr1_5_fr3[FR1.4-FR3.3-exact-fraction] ______
+test_attendance.py:126: in test_eligibility_fr1_2_fr1_4_fr1_5_fr3
+    assert eligible(attended, total) is expected
+E   assert False is True
+E    +  where False = eligible(3, 4)
+_____ test_eligibility_fr1_2_fr1_4_fr1_5_fr3[FR1.4-FR3.3-scaled-fraction] ______
+test_attendance.py:126: in test_eligibility_fr1_2_fr1_4_fr1_5_fr3
+    assert eligible(attended, total) is expected
+E   assert False is True
+E    +  where False = eligible(6, 8)
+____________ test_unrounded_threshold_fr1_3[FR1.3-exact-75-percent] ____________
+test_attendance.py:142: in test_unrounded_threshold_fr1_3
+    assert eligible(attended, total) is expected
+E   assert False is True
+E    +  where False = eligible(1500, 2000)
+___________ test_unrounded_threshold_fr1_3[FR1.3-exact-large-ratio] ____________
+test_attendance.py:142: in test_unrounded_threshold_fr1_3
+    assert eligible(attended, total) is expected
+E   assert False is True
+E    +  where False = eligible(750000, 1000000)
+_________________________ test_keyword_arguments_fr1_1 _________________________
+test_attendance.py:147: in test_keyword_arguments_fr1_1
+    assert eligible(attended=3, total=4) is True
+E   assert False is True
+E    +  where False = eligible(attended=3, total=4)
+_________________________ test_independent_calls_fr1_2 _________________________
+test_attendance.py:284: in test_independent_calls_fr1_2
+    assert eligible(3, 4) is True
+E   assert False is True
+E    +  where False = eligible(3, 4)
+=========================== short test summary info ============================
+FAILED test_attendance.py::test_eligibility_fr1_2_fr1_4_fr1_5_fr3[FR1.4-FR3.3-exact-threshold]
+FAILED test_attendance.py::test_eligibility_fr1_2_fr1_4_fr1_5_fr3[FR1.4-FR3.3-exact-fraction]
+FAILED test_attendance.py::test_eligibility_fr1_2_fr1_4_fr1_5_fr3[FR1.4-FR3.3-scaled-fraction]
+FAILED test_attendance.py::test_unrounded_threshold_fr1_3[FR1.3-exact-75-percent]
+FAILED test_attendance.py::test_unrounded_threshold_fr1_3[FR1.3-exact-large-ratio]
+FAILED test_attendance.py::test_keyword_arguments_fr1_1 - assert False is True
+FAILED test_attendance.py::test_independent_calls_fr1_2 - assert False is True
+7 failed, 66 passed in 0.15s

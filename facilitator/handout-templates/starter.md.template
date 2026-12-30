@@ -1,0 +1,37 @@
+# Beyond Vibe Coding — Exercise 1
+
+Welcome! Work in a fresh empty folder; use any AI assistant. Please wait for the facilitator before attempting later activities.
+
+## Before beginning
+
+Install Python 3.12 if possible from <https://www.python.org/downloads/> and open an editor. Extract this ZIP, open your terminal in the extracted folder, and prepare a Python environment.
+
+Windows (PowerShell):
+
+```powershell
+py -3.12 --version
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe --version
+```
+
+If the Python Launcher (`py`) is not available, use `python` after confirming its version. For macOS/Linux:
+
+```bash
+python3 --version
+python3 -m venv .venv
+./.venv/bin/python -m pip install -r requirements.txt
+./.venv/bin/python --version
+```
+
+Do not install unnecessary packages or use administrator privileges. This preparatory step only needs to be done once; ask the facilitator if installation is blocked. Use the same Python environment throughout.
+
+## Your task
+
+1. Open [prompt.md](prompt.md).
+2. Open a new AI chat, or a fresh folder named `attendance-vibe` in your editor.
+3. Copy the original prompt exactly. Do not add any other instructions or ask for improvements.
+4. Save your first output as `attendance.py` in the fresh folder. If you receive a code block, copy the code without its Markdown fences. Keep the initial version unchanged.
+5. Tell the facilitator when your first file is ready. Record the assistant/model you used (if known).
+
+Do not open other workshop materials until the facilitator tells you to proceed.

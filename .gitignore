@@ -1,0 +1,28 @@
+# Python and local environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.env
+.env.*
+*.log.local
+# Personal IDE settings and generated workflow artifacts
+.vscode/
+.kiro/
+aidlc/
+AGENTS.md
+# OS and editor files
+.DS_Store
+Thumbs.db
+*~
+# Local generated handouts, lab work, reports
+workspaces/
+dist/
+verification-results.json
+
+# Editable presenter source and speaker notes must remain private
+*.pptx
+*.ppt
+*.pptm
