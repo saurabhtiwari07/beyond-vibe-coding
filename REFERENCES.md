@@ -16,4 +16,4 @@ The deck includes the research reference Mock & Russo, *Vibe Coding: An Experime
 
 ## Workshop artifacts
 
-The first-prompt code, final AI-DLC code, canonical independent tests, completed practices interview and presentation are the supplied workshop artifacts. The approved requirements text is reproduced from the workshop discussion. The RED stub, student guides, summarized plan and verification scripts were prepared for classroom reproduction, clearly distinguished from native AI-DLC exports. The original run's full engine state, exact version, and audit history were not supplied; do not claim this repository is a full native export.
+The first-prompt code, final AI-DLC code, canonical independent tests, completed practices interview and presentation come from the workshop. The RED stub and plan are reconstructed for classroom practice. This repository is a teaching example, not a complete AI-DLC engine export.

@@ -1,6 +1,6 @@
 # Requirements Analysis — clarification worksheet
 
-Ask students to answer first, then compare with the rehearsed decisions.
+Answer the questions first, then compare with the agreed workshop decisions.
 
 | Question | Agreed answer |
 | --- | --- |

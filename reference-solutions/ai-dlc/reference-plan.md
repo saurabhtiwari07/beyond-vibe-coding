@@ -1,6 +1,6 @@
 # Reference code-generation plan
 
-This is a concise, student-readable reconstruction of the final revised plan from our actual AI-DLC code-generation discussion. Use it after attempting the plan yourself. Native framework metadata and approval records were not included in the uploaded source files.
+This is a concise, student-readable reconstruction of the final revised plan from our actual AI-DLC code-generation discussion. Use it after attempting the plan yourself. The summary is not a native workflow state export.
 
 1. Preserve the typed signature and docstring in the RED stub.
 2. Validate both types explicitly as Python int (reject bool and all non-int types) and raise descriptive ValueError.

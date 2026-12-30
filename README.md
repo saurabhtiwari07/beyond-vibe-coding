@@ -44,11 +44,10 @@ python -m pytest test_attendance.py -q
 
 ## After hands-on: revise and replay
 
-- [Student slide PDF](presentations/Beyond_Vibe_Coding_Workshop.pdf) — full slide-only presentation with optional mutation appendix. It includes results and should be read after attempting the exercises. The editable deck and speaker notes are private.
+- [Student slide PDF](presentations/Beyond_Vibe_Coding_Workshop.pdf) — presentation slides and optional mutation exercise. Read after attempting the exercises.
 - [Reference solutions](reference-solutions/README.md) — completed first-prompt and AI-DLC implementations, reconstructed RED stub and approved plan. Use these only after attempting the exercises or for a clearly labelled offline replay.
-- [Evidence and test integrity](evidence/README.md) — test outcomes, traceability and SHA-256 values.
+- [Reference results and test integrity](evidence/README.md) — expected replay outcomes and SHA-256 values.
 - [Further reading](REFERENCES.md) — official documentation and research reference.
-- [Facilitator guide](facilitator/README.md) — delivery sequence and backup options.
 
 To replay all five scenarios without AI, run from the repository root with your prepared Python environment:
 
@@ -56,7 +55,7 @@ To replay all five scenarios without AI, run from the repository root with your 
 python tools/verify_reference.py
 ```
 
-This runs isolated copies of the reference implementations against the same approved suite and checks the hashes. The historical rehearsal first-prompt result was 20/73; the packaged first-prompt reference replays as 21/73. The cause of the one-case difference is unconfirmed. Both observations are preserved.
+This runs isolated copies of the reference implementations against the same approved suite and checks the hashes. See the reference results after your own attempt.
 
 ## What you will learn
 
@@ -70,4 +69,3 @@ AI-DLC (AI-Driven Development Life Cycle) provides a structured workflow for the
 
 Passing 73 cases demonstrates that those cases passed. It does not prove complete correctness, 100% code coverage or superiority of a model. The first-prompt and structured runs have different requirement detail and feedback, so the comparison is educational rather than a controlled tool benchmark.
 
-See [publication checklist](facilitator/PUBLISHING.md) before making subsequent updates.

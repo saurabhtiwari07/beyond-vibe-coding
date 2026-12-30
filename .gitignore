@@ -17,7 +17,7 @@ AGENTS.md
 .DS_Store
 Thumbs.db
 *~
-# Local generated handouts, lab work, reports
+# Local lab work and reports
 workspaces/
 dist/
 verification-results.json
@@ -26,3 +26,11 @@ verification-results.json
 *.pptx
 *.ppt
 *.pptm
+
+# Keep workshop delivery and internal verification artifacts private
+/facilitator/
+/private/
+/evidence/*.log
+/evidence/*.json
+/evidence/packaging-verification.md
+*.zip

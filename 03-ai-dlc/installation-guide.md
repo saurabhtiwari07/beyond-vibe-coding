@@ -2,7 +2,7 @@
 
 The workshop's rehearsed AI-DLC implementation ran inside the Kiro IDE. AI-DLC is an engineering methodology; the [AWS Labs workflow repository](https://github.com/awslabs/aidlc-workflows) is an implementation of the methodology. Other supported assistants can run it, and a regular LLM can follow an equivalent manual process.
 
-Installation guidance was checked against the upstream documentation during preparation. The upstream tool changes over time; our original workshop did not record its exact release. **Record your installed version and verify the commands against that release.** We have not reinstalled or re-run a live authenticated Kiro session during packaging.
+The upstream tool changes over time; the original workshop did not record its exact release. **Record your installed version and verify the commands against that release.**
 
 ## 1. Install and sign in to Kiro
 
