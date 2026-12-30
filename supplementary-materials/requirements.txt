@@ -1,0 +1,21 @@
+# =========================================================================
+# Consolidated requirements for ALL FOUR demo folders:
+#   Vibe_Coding_TDD, SDLC_Pipeline, TDD, HITL
+#
+# Install this ONCE into the single shared venv at the project root.
+# =========================================================================
+
+# --- Vibe_Coding_TDD (Streamlit app + pytest) ---
+streamlit
+pytest
+
+# --- SDLC_Pipeline (FastAPI backend + Chrome extension) ---
+fastapi
+uvicorn
+SpeechRecognition
+
+# --- TDD and HITL (Groq-powered LLM pipelines) ---
+python-dotenv
+python-multipart
+langchain-core
+langchain-groq

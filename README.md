@@ -57,6 +57,12 @@ python tools/verify_reference.py
 
 This runs isolated copies of the reference implementations against the same approved suite and checks the hashes. See the reference results after your own attempt.
 
+## Supplementary Learning Materials
+
+Explore the [supplementary learning materials](supplementary-materials/README.md)
+provided by Dr. Saurabh Tiwari, including the Vibe Coding, SDLC Pipeline,
+and Human-in-the-Loop demos and a sample audio specification.
+
 ## What you will learn
 
 - Clarify business requirements before coding.

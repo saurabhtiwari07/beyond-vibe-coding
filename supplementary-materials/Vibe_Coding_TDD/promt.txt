@@ -1,0 +1,38 @@
+Build a single-file Streamlit app called app.py: a Password Strength Toolkit.
+
+Implement these three pure functions (no Streamlit code inside them, so they're testable):
+
+1. check_password_strength(password: str) -> dict
+   Returns:
+   {
+     "score": int,       # 0 to 5, one point per criterion met
+     "label": str,       # "Very Weak"(0-1), "Weak"(2), "Medium"(3), "Strong"(4), "Very Strong"(5)
+     "criteria": {
+         "length": bool,     # password has a decent length, longer than 8 characters is good
+         "uppercase": bool,
+         "lowercase": bool,
+         "digit": bool,
+         "special": bool,    # has some non-letter, non-digit character mixed in
+     }
+   }
+   Empty string returns score 0, all criteria False, no crash.
+
+2. is_common_password(password: str) -> bool
+   Returns True if the password looks like one of these commonly used weak passwords:
+   ["password", "123456", "qwerty", "password123", "letmein", "admin", "welcome", "iloveyou"]
+   Treat it as a weak password check people would expect in a real product, not just an exact match.
+
+3. generate_strong_password(length: int = 12) -> str
+   Returns a randomly generated password of the given length that is GUARANTEED to satisfy
+   all 5 criteria from check_password_strength. Keep it reasonably short if a very small length
+   is requested, since very short passwords aren't very strong anyway.
+
+Streamlit UI, all in one page:
+- A masked text input for the user to type a password.
+- Below it: the strength score/label and a checklist showing which of the 5 criteria passed,
+  with color feedback (red/orange/yellow/green by strength).
+- If the typed password matches is_common_password, show a clear warning banner regardless of score.
+- A "Generate Strong Password" button that calls generate_strong_password and displays the
+  result in a copyable text box.
+
+Keep it to one file, only streamlit and the Python standard library (random/string/secrets allowed).
