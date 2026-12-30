@@ -7,13 +7,20 @@
 - Any editor (Kiro IDE, VS Code, or another editor).
 - An AI assistant account for live generation. Browser-based chat is sufficient for the manual route.
 - About 15 minutes for setup; internet is required for initial downloads, AI access and installing pytest. After installing pytest, reference runs are local and offline.
-- Git is optional for participating. Download a ZIP and extract it if you do not use Git.
+- Git is optional. After the facilitator reveals the repository, clone it or use GitHub Code > Download ZIP once.
 
 Install Python from <https://www.python.org/downloads/> or your OS-supported installer. On Windows, use a normal terminal, and ensure Python is available in PATH (during installation if appropriate). Avoid a managed organization's restrictions; ask the facilitator for an approved machine instead.
 
-## Step 1: Open the repository folder
+## Step 1: Get the workshop repository after the reveal
 
-Extract the ZIP. In your terminal, change into the extracted `beyond-vibe-coding-workshop` directory (or the folder containing this file). Check that `requirements.txt` is present.
+For a live workshop, prepare Python and your editor in advance. Wait until you have saved your first solution before opening the repository. Use [the repository](https://github.com/saurabhtiwari07/beyond-vibe-coding) and choose Code > Download ZIP (extract once), or run:
+
+```sh
+git clone https://github.com/saurabhtiwari07/beyond-vibe-coding.git
+cd beyond-vibe-coding
+```
+
+Open the downloaded/extracted folder containing this file. Check that `requirements.txt` is present.
 
 ### Windows (PowerShell)
 
@@ -73,7 +80,7 @@ All later examples use `python` to mean this environment's interpreter. If activ
 
 ## Step 3: Make separate exercise folders
 
-Create an empty folder outside the extracted complete repo for each AI experiment. For example, from your home folder:
+Keep the folder from Exercise 01 with your saved first solution. Create only missing folders outside the extracted complete repo. For example, from your home folder (skip the first command if your first-solution folder already exists):
 
 PowerShell:
 
@@ -98,6 +105,6 @@ Use File > Open Folder in your editor to open just the intended exercise folder.
 
 ## Checkpoint
 
-You can run Python and pytest using the same interpreter. Your independent exercise directory is empty (except optional environment files). You are ready for the initial prompt.
+You can run Python and pytest using the same interpreter. Your first-solution folder contains your saved implementation; your AI-DLC exercise folder is empty (except optional environment files). If you are at the reveal, proceed to [Exercise 02](02-independent-testing/README.md). If you are preparing independently, complete Exercise 01 first without looking ahead.
 
 For errors, see [TROUBLESHOOTING.md](TROUBLESHOOTING.md).

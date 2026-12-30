@@ -1,14 +1,13 @@
-# Packaging verification
+# Packaging verification — single-repository edition
 
-The complete workshop repository was checked locally during preparation.
+The workshop is delivered through one GitHub repository. The original staged handout packaging was superseded; exercises now share a single download and student guide.
 
-- The original test suite, supplied vibe-coded and final AI-DLC implementations, match the exact uploaded bytes. The student slide PDF was exported from the unchanged private final presentation. The editable file is excluded from this repository.
-- Python 3.12.16 with pytest 9.2.0 successfully reproduced 73 collected cases in five isolated reference executions. The test suite hashes were unchanged, and the copied implementation was restored after the mutation.
-- The fresh reference results are 21 passed/52 failed for the packaged first-prompt file, 2/71 for RED, 73/0 for GREEN, 66/7 for the mutant and 73/0 for restored GREEN. The previous slide's historical 20/53 first-prompt count is retained, labelled separately in the guide.
-- The three staged handouts were generated and checked for their intended content. The first handout has no tests or answers; the test-reveal handout has no implementation; the AI-DLC handout contains a RED stub and no finished implementations or slide PDF.
-- Relative links were checked in the complete Markdown documentation and generated handouts. The student PDF was checked visually on all 11 slide pages, including the optional mutation appendix. The export excludes speaker notes and embedded attachments. The repository ZIP contains the PDF and no editable presentation files.
-- Project initialized locally with Git main branch; no remote, publication or commit performed. The full ZIP contains workshop materials only, not .git, virtual environments, caches, editable presentations or speaker notes.
+- The canonical test suite, supplied first-prompt and AI-DLC implementations, RED stub, approved requirements and reference verification script retain the bytes from the initial repository package.
+- The private presentation retains all 11 slides and speaker notes. The student PDF contains 11 slides, with the single repository link and QR code on slide 3, historical and replay results distinguished on slide 10, and the optional mutation appendix on slide 11. The QR decodes to the intended repository URL, which is also clickable in the PDF. The other nine slide images match the prior PDF export pixel for pixel. Speaker notes, editable presentation files and embedded attachments are excluded from the student package.
+- The published initial repository was reported verified by its maintainer. This updated package is prepared for a subsequent commit; it does not itself change GitHub.
+- Local relative Markdown links, file integrity, and all five reference runs were checked in the revised package. Python 3.12.16 with pytest 9.2.0 reproduced 21 passed/52 failed (packaged first prompt), 2/71 (RED), 73/0 (GREEN), 66/7 (mutant), and 73/0 (restored GREEN). Hash verification confirms preservation of the canonical test suite and reference files.
+- The repository ZIP contains the PDF, exercises, guidance, evidence and local verifier, but no .git, environment folders, caches, editable PowerPoint or separate staged handout ZIPs.
 
 ## Limits
 
-Test verification uses the installed Python and pytest in the preparation environment. Windows and macOS setup instructions were checked against documented commands but not executed on those operating systems. Live authentication, installing/upgrading the native AI-DLC runtime, and cloud model generation were not repeated. The official version-specific guides are linked and a manual alternative is provided. We have not assigned a public license and no publication occurred. Test success does not prove all possible behaviors or qualitative requirements.
+Windows and macOS setup commands were reviewed but not run on those systems in this preparation environment. Live AI generation, native AI-DLC installation/authentication, and cloud account limits were not retested. The manual route and clearly labelled local reference replay are available. The historical rehearsal first-prompt result was 20/53; the packaged replay is 21/52, and the cause of that difference is unconfirmed. The public repository does not technically conceal the answers before the facilitator's reveal. No public license has been assigned. Passing tests does not establish complete correctness or quantitative code coverage.

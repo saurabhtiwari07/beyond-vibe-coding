@@ -4,7 +4,7 @@
 
 ## A. Test your code against the supplied suite
 
-1. Obtain [test_attendance.py](test_attendance.py) from the facilitator. This is the **unchanged** independently generated, human-approved suite of 73 pytest cases.
+1. Open the repository after the facilitator reveals it. Download or copy [test_attendance.py](test_attendance.py) from this folder. This is the **unchanged** independently generated, human-approved suite of 73 pytest cases.
 2. Copy that file into the folder that already contains your original `attendance.py`. Do not change either file yet.
 3. Open a terminal in that exact folder. It should contain:
 

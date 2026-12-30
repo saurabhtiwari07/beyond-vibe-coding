@@ -1,61 +1,73 @@
 # Beyond Vibe Coding
 ### From AI-generated code to AI-driven software engineering
 
-A practical Python workshop that starts with a tiny examination-eligibility function and develops it using a disciplined engineering process. The examination policy is fictional and is not a real university rule.
+A hands-on Python workshop. We start with a simple attendance eligibility prompt, then apply a structured engineering process to the same problem. The examination policy is fictional.
 
-**Audience:** students who know basic Python functions, conditions, exceptions and how to open a terminal. No cloud service, AWS account, deployment, database or GitHub account is required for the lab itself. You need an AI assistant for live generation; the reference replay also works without one.
+**One repository for all exercises:** <https://github.com/saurabhtiwari07/beyond-vibe-coding>
 
-> **Live workshop participants:** do not clone or open this complete answer kit until your facilitator releases it. Use the staged handouts first. This repository includes approved requirements, expected results, test code and reference answers.
+> **Live workshop participants:** if you have not yet saved your first AI-generated solution, stop here. Follow only the prompt shown by your facilitator. Do not open the tests, requirements, slides or reference answers until you have saved the original code. After the facilitator reveals this repository, come back here and start with Exercise 02.
 
-## Learning outcomes
+## Start here
 
-- Experience what a simple prompt does well and where ambiguity produces different behavior.
-- Separate business requirements from implementation.
-- Use AI-DLC (AI-Driven Development Life Cycle) or equivalent human-controlled engineering steps.
-- Combine acceptance test-driven development (ATDD), test-driven development (TDD) and Assertion First.
-- Use independently derived expected results and keep approved assertions unchanged.
-- Observe RED (behavior not implemented), GREEN (tests pass), and a deliberate code mutation.
-- Distinguish passing a test suite from proving complete correctness.
+**Before the reveal:** have Python 3.12, an editor and an AI assistant ready. The facilitator will display the first prompt. Save your initial response as `attendance.py` in its own empty `attendance-vibe` folder without making fixes.
 
-## Where to start
+**At the reveal:** download this repository once (GitHub **Code > Download ZIP**) or clone it:
 
-1. Read [SETUP.md](SETUP.md) and prepare your environment.
-2. [Exercise 1: first solution](01-vibe-coding/README.md) — only the initial prompt.
-3. [Exercise 2: independent verification](02-independent-testing/README.md) — run and understand the approved test suite.
-4. [Exercise 3: AI-DLC](03-ai-dlc/README.md) — clarify, approve, independently test, implement and verify. Choose the Kiro path or any-LLM path.
-5. [Exercise 4: mutation testing](04-mutation-testing/README.md) — optional backup and extension.
-6. [Reference solutions](reference-solutions/README.md) — use only after attempting the exercises, or for an explicitly labelled replay.
+```sh
+git clone https://github.com/saurabhtiwari07/beyond-vibe-coding.git
+cd beyond-vibe-coding
+```
 
-Use [WORKSHEET.md](WORKSHEET.md) to record results and reflections. See [TROUBLESHOOTING.md](TROUBLESHOOTING.md) for common errors. The [student slide PDF](presentations/Beyond_Vibe_Coding_Workshop.pdf) follows the same sequence and includes optional mutation testing on page 11. Share the PDF only after the first-prompt experiment and hands-on exercises, as it contains results and answers. The editable presentation and speaker notes are private and not included.
+If using ZIP, extract it and open the folder containing this README. Follow [SETUP.md](SETUP.md) to prepare Python and pytest. You do not need GitHub credentials or an AWS cloud account. Keep this repository as your read-only guide and source of supplied files. Open only your own separate working folders in your AI coding assistant.
 
-## Repository map
+## Hands-on exercises
 
-| Folder | What it contains |
-| --- | --- |
-| `01-vibe-coding/` | Original classroom prompt and instructions |
-| `02-independent-testing/` | Frozen 73-case pytest suite, approved requirements, independent test-author prompt, traceability |
-| `03-ai-dlc/` | AI-DLC setup, prompts, decisions and approval checkpoints, alternative workflow |
-| `04-mutation-testing/` | Optional deliberate-defect exercise |
-| `reference-solutions/` | Authentic first-prompt and final AI-DLC implementations, reconstructed RED stub |
-| `evidence/` | Recorded execution results and integrity information |
-| `facilitator/` | Reveal sequence, timing, offline fallback and publishing instructions |
-| `tools/` | Safe, repeatable local reference verification and handout builder |
-| `presentations/` | Student slide PDF only (no editable deck or speaker notes) |
+| Order | What you will do | Instructions |
+| --- | --- | --- |
+| 01 | Generate and save your first solution using any AI assistant | [First prompt](01-vibe-coding/README.md) (already completed if you are at the reveal) |
+| 02 | Copy the unchanged 73-case test file beside your first solution, run pytest and record the results | [Independent testing](02-independent-testing/README.md) |
+| 03 | Agree on practices and requirements, approve assertions, establish RED, approve a plan and implement until GREEN in a new folder | [AI-DLC hands-on](03-ai-dlc/README.md) |
+| 04 | Change one comparison operator in a copy of the GREEN implementation, run the same tests and restore it | [Optional mutation testing](04-mutation-testing/README.md) |
 
-## Quick reference verification (after the reveal)
+### Quick start at Exercise 02
 
-From this repository root, using the Python environment prepared in SETUP.md:
+1. Copy [02-independent-testing/test_attendance.py](02-independent-testing/test_attendance.py) to your `attendance-vibe` folder (beside `attendance.py`).
+2. Open your terminal inside `attendance-vibe` using the Python environment prepared in [SETUP.md](SETUP.md).
+3. Run the following command:
+
+```sh
+python -m pytest test_attendance.py -q
+```
+
+4. Record your actual pass/fail counts in [WORKSHEET.md](WORKSHEET.md). Keep the original code and frozen tests unchanged. A collection/import error is a setup issue; see [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
+5. Continue to Exercise 03 when the facilitator asks. Use the provided test suite in a fresh `attendance-aidlc` folder. Read the AI-DLC guide for the native Kiro route or the equivalent workflow with any LLM. If live AI access is unavailable, use the labelled reference replay.
+
+## After hands-on: revise and replay
+
+- [Student slide PDF](presentations/Beyond_Vibe_Coding_Workshop.pdf) — full slide-only presentation with optional mutation appendix. It includes results and should be read after attempting the exercises. The editable deck and speaker notes are private.
+- [Reference solutions](reference-solutions/README.md) — completed first-prompt and AI-DLC implementations, reconstructed RED stub and approved plan. Use these only after attempting the exercises or for a clearly labelled offline replay.
+- [Evidence and test integrity](evidence/README.md) — test outcomes, traceability and SHA-256 values.
+- [Further reading](REFERENCES.md) — official documentation and research reference.
+- [Facilitator guide](facilitator/README.md) — delivery sequence and backup options.
+
+To replay all five scenarios without AI, run from the repository root with your prepared Python environment:
 
 ```sh
 python tools/verify_reference.py
 ```
 
-This runs each snapshot in its own temporary directory, uses the same approved test file, introduces and restores one mutation in a copy, and checks the expected counts and hashes. It does not use an AI service or modify the reference files. See [evidence/README.md](evidence/README.md). Note that the reproduced first-prompt file passes 21/73, whereas the historical slide records 20/73. We retain both observations; the cause of the one-case difference is unconfirmed.
+This runs isolated copies of the reference implementations against the same approved suite and checks the hashes. The historical rehearsal first-prompt result was 20/73; the packaged first-prompt reference replays as 21/73. The cause of the one-case difference is unconfirmed. Both observations are preserved.
 
-## What AI-DLC adds
+## What you will learn
 
-An AI model can produce excellent code with a well-specified prompt. The point of this workshop is not to prove one tool is superior. AI-DLC supplies a structured workflow with artifacts, approvals and guardrails; the engineering practices can also be performed manually with another assistant. The workshop uses the AWS Labs implementation in Kiro as one example. The custom test-first/independent-test method is **our chosen workflow**, not a universal requirement of AI-DLC.
+- Clarify business requirements before coding.
+- Use ATDD, TDD and Assertion First to review expected behavior independently of implementation.
+- Establish meaningful RED and verify GREEN against unchanged assertions.
+- Use mutation testing to check whether tests detect a deliberately introduced defect.
+- Understand how human approvals, saved artifacts and guardrails support repeatable engineering.
 
-The code and tests are small on purpose. All activities are local, and the same approved suite is used for both implementations. Passing 73 cases is evidence for those cases; it is not a proof of all possible behavior, numerical code coverage, or superiority of a model.
+AI-DLC (AI-Driven Development Life Cycle) provides a structured workflow for these practices. The AWS Labs implementation used with Kiro is one option; the engineering approach also works manually with other assistants. The chosen custom test-first workflow is our teaching configuration, not a requirement of every AI-DLC project.
 
-See [REFERENCES.md](REFERENCES.md) for official documentation and further reading. This local package is prepared for the workshop; see [publishing checklist](facilitator/PUBLISHING.md) before making it public.
+Passing 73 cases demonstrates that those cases passed. It does not prove complete correctness, 100% code coverage or superiority of a model. The first-prompt and structured runs have different requirement detail and feedback, so the comparison is educational rather than a controlled tool benchmark.
+
+See [publication checklist](facilitator/PUBLISHING.md) before making subsequent updates.

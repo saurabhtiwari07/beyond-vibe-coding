@@ -44,7 +44,7 @@ Human Gate 1: approve requirements. Save the approved document. If the next stag
 
 If authoring from scratch, use `../02-independent-testing/test-generation-prompt.md` and only the approved requirements in another chat. Review and approve all expected outcomes manually. For the in-class comparison, copy the provided canonical 73-case `test_attendance.py` unchanged.
 
-Create the minimal typed stub from [README.md](README.md) (or use the reconstructed stub distributed with the AI-DLC lab handout). This is not implementation. Ensure pytest can import the stub. Record the file hash before testing.
+Create the minimal typed stub from [README.md](README.md) (or use the [reconstructed RED stub](../reference-solutions/ai-dlc/red/attendance.py) in this repository). This is not implementation. Ensure pytest can import the stub. Record the file hash before testing.
 
 Human Gate 2: approve assertions, then execute `python -m pytest test_attendance.py -q --tb=no`. Confirm meaningful RED failures, not collection errors.
 

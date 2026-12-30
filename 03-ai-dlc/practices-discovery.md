@@ -18,7 +18,7 @@ Before coding, agree how you will work. These choices suit a two-argument Python
 | Deployment | None | Local demonstration only |
 | Code style | Minimal, readable Python | Avoid unnecessary architecture |
 
-See [practices-discovery-reference.md](practices-discovery-reference.md) for the actual completed practice interview. Its local branch name reflects the original machine; use your existing local branch rather than creating another or changing branch names unnecessarily. The student handout uses this summarized checklist.
+See [practices-discovery-reference.md](practices-discovery-reference.md) for the actual completed practice interview. Its local branch name reflects the original machine; use your existing local branch rather than creating another or changing branch names unnecessarily. Use this summarized checklist during the workshop.
 
 ### What each term means
 

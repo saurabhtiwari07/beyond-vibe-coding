@@ -55,7 +55,7 @@ def eligible(attended: int, total: int) -> bool:
     raise NotImplementedError("Business rules not implemented")
 ```
 
-Copy the unchanged `test_attendance.py` beside it. If you received the provided AI-DLC lab handout, the same reconstructed stub is supplied at its root as `attendance.py`.
+Copy the unchanged `test_attendance.py` beside it. Alternatively, copy the [reconstructed RED stub](../reference-solutions/ai-dlc/red/attendance.py) into your own new project as `attendance.py`. Do not open the GREEN solution yet.
 
 Open a terminal in the working project (you can use a venv created there):
 

@@ -2,7 +2,7 @@
 
 **Time:** 5–10 minutes.
 
-1. Complete the setup instructions. Open an **empty** project folder named `attendance-vibe` or a fresh chat. Do not attach requirements, tests, reference answers or the workshop deck.
+1. Open an **empty** project folder named `attendance-vibe` or a fresh chat. In a live workshop, use the prompt on the slide before opening the repository. Do not attach requirements, tests, reference answers or the workshop deck.
 2. Copy only the text in [prompt.md](prompt.md) to any AI assistant. Do not provide extra requirements.
 3. If the assistant prints code, copy the Python code (not Markdown fences) into `attendance.py`. If it creates the file for you, review that the filename and function name are correct.
 4. Save the first version unchanged. Use your editor to make a backup named `attendance_original.py` outside the working folder; do not ask the AI to fix or improve the initial solution yet.
@@ -15,4 +15,4 @@ attendance-vibe/
     attendance.py
 ```
 
-The facilitator will tell you when to continue. Do not peek at the answer folders or run later exercises before the reveal.
+The facilitator will reveal the single GitHub repository after you save the first version. Then follow the root README and [Exercise 02](../02-independent-testing/README.md). Do not peek at the answer folders or run later exercises before the reveal.
